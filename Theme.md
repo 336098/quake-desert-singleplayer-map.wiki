@@ -2,7 +2,17 @@ For the inspiration behind the level, I thought of a direction I hadn't taken be
 
 Some key places of inspiration from various games that helped me style this map were Dust and Dust2 from Counter Strike: Global Offensive, and the grand city of Ala Mhigo from Final Fantasy XIV Online.
 
--picture of dust2 and ala mhigo
+![](https://cdn.cloudflare.steamstatic.com/apps/csgo/images/dust2/small_screens/shot10a.jpg?v=1)
+
+The war-torn and weathered stone foundations of Dust2.
+
+***
+
+![](https://lh3.googleusercontent.com/proxy/Ep7ffK4T4DqlSqVOgGsn6wuu5A5zNU3eWOi6aQHeQ2yW8lk-tDbcU41-DUvTpxnvqGjAN8ys9Q3Qt0kL6DF8B2fciLmPqJq04Vkek-iqdJz1mJScXSaUpyp0vqT4WxW9jNpRempoNcJpe6ouwu8sbWJNhj1DNjc8xW_Jgl0)
+
+The street markets of Ala Mhigo featuring intricate sandstone architecture.
+
+***
 
 ## Where is this place in the world?
 The level takes place in a desert town reminiscent of Middle Eastern architecture.
@@ -18,3 +28,8 @@ The player stumbles across this town only to find that the main residents have a
 
 ## What here is not what it appears to be?
 The investigation eventually leads to the heart of the palace, where the player comes to find that the floor underneath the main chamber opens up after exploring. Dropping down into this cavernous sewer reveals a gigantic evil entity that is the root of the corruption, and ridding the town of it must guarantee the cease of the monsters' invasion.
+
+***
+
+# The WAD collection that was amassed contains the following textures:
+![](https://i.imgur.com/6lNVlR7.png)![](https://i.imgur.com/YbLmMM1.png)
