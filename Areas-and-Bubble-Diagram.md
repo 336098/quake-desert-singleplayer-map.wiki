@@ -44,6 +44,7 @@ Enemies were the core focus of the west wing, but here the focus is on platformi
 
 # 7. Underground Chamber
 ## **Narrative**
-After activating both buttons, a large explosion can be heard somewhere nearby. Rushing back to the grand hall to investigate, the player notices a large chunk of the floor missing, with a gaping chasm leading to the palace's drainage route below! Can this be where the root of the evil plaguing the town lies? 
+After activating both buttons, a large explosion can be heard somewhere nearby. Rushing back to the grand hall to investigate, the player notices a large chunk of the floor missing, with a gaping chasm leading to the palace's drainage route below! Can this be where the root of the evil plaguing the town lies? Peering down into the abyss, there's only one way to find out!
 
 ## **Gameplay**
+Jumping down into the hole leads the player into the final hidden chamber of the palace. Unlike the ornate sculpture of the rest of the place, this grungy hole appears to just be a cave with puddles spread about. The player lands in a small pool of shallow water upon jumping down to negate any fall damage, and this is where the confrontation with the final boss takes place. The player will need to dodge and weave using the rocks within this large open chamber to kill the boss, and open up the sewage grate to reach the end portal and complete their task.
