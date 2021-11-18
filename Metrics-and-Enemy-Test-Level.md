@@ -15,3 +15,11 @@
 8. Steps should be used anywhere from 4 to 8 units per step in order for it to look and feel organic to the player. Steps less than 4 units would create unneeded geometry where a ramp would better suffice. It's advised to also use a clipping brush to create an invisible ramp up the steps if the player doesn't like their head bobbing as they go up the stairs.
 
 9. Describing the "steepness" of a ramp is a bit difficult, so I suppose a good average size that was found is the result of a 120 unit high and 184 unit long box sliced in half diagonally. The steepness created looks natural, but it should be noted that the player can climb up some incredibly steep surfaces; some of which look like they wouldn't even be able to. I'd usually advise against it because it just looks and feels strange to do so, but it still is possible if it really is needed.
+
+10. A standard room's minimum ceiling seems to be best at 168 units from the ground. Depending on the size and purpose of the room, it can extend much higher than this, and I'd actually recommend it if the room is trying to convey a sense of majesty or scale.
+
+11. A confined room's ceiling should probably be no less than 136 units from the ground. Perhaps passageways can be smaller, but ultimately it's best to avoid having players bump their heads on any ceiling.
+
+12. For a short hallway, a decent distance that serves just a means to transition between rooms with a quick travel time seems to be anywhere between 264 and 296 units. These measurements could also be used for a small room with maybe a few enemies, but it would be hard to pack any sort of puzzle or platforming in it.
+
+13. A much longer hallway can be something around the range of 776 units. Anything longer and the player might get bored with that section of the level unless something is chasing them through the hall or there is something else interesting going on to keep them occupied.
