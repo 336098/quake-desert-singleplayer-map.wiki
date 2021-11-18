@@ -1,5 +1,7 @@
 In order to break up and explain the flow of my map, I have thought of seven areas for the map, each serving their own purpose and theme. A bubble diagram detailing the level progression is also included to visualize for players before entering the level.
 
+![](https://i.imgur.com/e6zdN7S.png)
+
 # 1. Bazaar 
 ## **Narrative**
 The first area the player will spawn into, and the first of two sections of the town. An open-air market complete with stalls set up to sell wares as well as basic houses that can be entered.
