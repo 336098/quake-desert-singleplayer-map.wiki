@@ -1,3 +1,6 @@
+# Metrics
+In order to help with the creative process, I compiled a list of good measurements to take into consideration when working in the level editor. I designed a small test arena using the prototype textures and jotted down some key notes as follows:
+
 1. The narrowest path to be used should be 64 Quake units wide. The player can technically walk on 48 unit paths, but the amount of wiggle room is basically nonexistent, so I'd advised against going smaller than 64.
 
 2. A standard path's size feels good at about 128 units. This is double the minimum width, and provides enough room for strafing left and right to dodge projectiles or evade enemies in the hall, but also is still enclosed enough that it feels like a passageway and not an open space.
@@ -23,3 +26,18 @@
 12. For a short hallway, a decent distance that serves just a means to transition between rooms with a quick travel time seems to be anywhere between 264 and 296 units. These measurements could also be used for a small room with maybe a few enemies, but it would be hard to pack any sort of puzzle or platforming in it.
 
 13. A much longer hallway can be something around the range of 776 units. Anything longer and the player might get bored with that section of the level unless something is chasing them through the hall or there is something else interesting going on to keep them occupied.
+
+***
+
+# Enemy Testing
+## Ranged
+While at first I figured ranged enemies would require cover to stand behind in order to counteract, it turns out that ranged enemies (the soldiers) are quite poor shots. Just moving around them will cause them to miss, as it seems they don't aim-predict your movement. The only real danger these enemies will pose is if you are in a confined space, since you won't have anywhere to move and avoid their shots. These types of enemies also function poorly in a group setting, since they can damage each other on accident and may end up helping the player with friendly fire. Ultimately, ranged enemies seem best fit for tight corridors provided there are spots for cover.
+
+## Melee
+The knight units were used to test the melee group. The first thing I noticed was that they were much more burly than the ranged and took double the shots to kill. They also seemed to function decently when used in a group against the player. As expected, any sort of elevation difference will trivialize these enemy types, so it's best to fight on flat ground. I found they work best when paired with a large room to give the player ample space to run around and shoot while they pursue.
+
+## Swarmer
+Tarbabies were used for the swarmer test, and proved to be quite comparable to the melee results. The biggest difference was that they could jump quite high, so when fighting in areas with varying elevation, they can still navigate to the player. The sporadic movement made these enemies difficult to hit, so it may turn out to be frustrating to fight a large pack of these all at once. I think just a couple at a time will provide enough challenge, but I found these types to be somewhat interchangeable with melee units in terms of their relevancy.
+
+## Heavy
+Heavy units are the biggest change from any other type. All heavy units in the game are either considered to be bosses or mini-bosses. They hit incredibly hard and even move fast despite being so large (the shambler was the one being tested). I tried fighting them in a group setting, and that is definitely not the way these enemies were meant to be implemented. Because of how many resources must be dumped into downing them and with how hard they hit, they are best to be used sparingly or at critical points during a level, such as an end boss.
