@@ -5,3 +5,6 @@ The magic carpet section is now situated over lava to make the journey more peri
 
 ![](https://i.imgur.com/T0P5I4E.png)
 Knights stand ready to swarm the player at the door's entrance to protect the shambler.
+
+
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=ArsPmmeIAiI)](https://www.youtube.com/watch?v=ArsPmmeIAiI)
