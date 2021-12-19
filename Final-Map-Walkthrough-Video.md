@@ -4,4 +4,4 @@ The official release can be found [in the releases section of this repository](h
 
 ***
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=zU0GlCkcMDw)](https://www.youtube.com/watch?v=zU0GlCkcMDw)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=0Rb4sDfGXh8)](https://www.youtube.com/watch?v=0Rb4sDfGXh8)
