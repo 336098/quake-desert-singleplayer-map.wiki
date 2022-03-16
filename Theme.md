@@ -8,7 +8,7 @@ The war-torn and weathered stone foundations of Dust2.
 
 ***
 
-![](https://imgur.com/a/VGcBGbJ)
+![](https://i.imgur.com/nh0O2sL.jpg)
 
 The street markets of Ala Mhigo featuring intricate sandstone architecture.
 
