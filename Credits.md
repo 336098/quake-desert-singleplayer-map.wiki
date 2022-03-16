@@ -1,5 +1,5 @@
 # Level Designer
-Nathaniel Vladic (add website)
+Nathaniel Vladic (nvladic.weebly.com)
 
 # WADs (Texture files)
 1. https://www.quaddicted.com/files/wads/alice_tex.rar
